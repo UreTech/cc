@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{34979e05-5ccc-4d51-9d6e-058a19a458cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\ccpm">
+      <UniqueIdentifier>{7899701f-8524-417e-ad70-3ebe818db800}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\ccsb">
+      <UniqueIdentifier>{37118c06-4455-4f7f-acb5-9ec955d0f687}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\ccve">
+      <UniqueIdentifier>{82b7724f-f0df-42de-ac95-06a91594d797}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\util">
+      <UniqueIdentifier>{e5d07b2e-4795-4995-abad-2267840fc9d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\wav">
+      <UniqueIdentifier>{ead0c2b8-9d82-4e0c-8407-0c408683a576}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\include\cc\ccpm\ccpm.cpp">
+      <Filter>include\ccpm</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\ccsb\ccsb.cpp">
+      <Filter>include\ccsb</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\ccve\ccve.cpp">
+      <Filter>include\ccve</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\util\filesys.cpp">
+      <Filter>include\util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\util\random_type.cpp">
+      <Filter>include\util</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\wav\wav.cpp">
+      <Filter>include\wav</Filter>
+    </ClCompile>
+    <ClCompile Include="..\include\cc\util\ccompiler-util.cpp">
+      <Filter>include\util</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\include\cc\ccpm\ccpm.h">
+      <Filter>include\ccpm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\ccsb\ccsb.h">
+      <Filter>include\ccsb</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\ccve\ccve.h">
+      <Filter>include\ccve</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\util\filesys.h">
+      <Filter>include\util</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\util\random_type.h">
+      <Filter>include\util</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\util\utypes.h">
+      <Filter>include\util</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\wav\wav.h">
+      <Filter>include\wav</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\cc-config.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\cc\util\ccompiler-util.h">
+      <Filter>include\util</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

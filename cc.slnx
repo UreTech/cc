@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cc-EXAMPLE-TEMPLATE-visual-effects-lib/cc-EXAMPLE-TEMPLATE-visual-effects-lib.vcxproj" Id="efc042bc-abcd-4641-9825-2372e0174b6b">
+    <BuildDependency Project="cc-lib/cc-lib.vcxproj" />
+  </Project>
+  <Project Path="cc-lib/cc-lib.vcxproj" Id="4bc574ba-0278-4822-96bd-350bca0d2061" />
+  <Project Path="cc-visual-effects-v0-lib/cc-visual-effects-v0-lib.vcxproj" Id="efc042bc-f2d9-4641-9825-2372e01746b6">
+    <BuildDependency Project="cc-lib/cc-lib.vcxproj" />
+  </Project>
+  <Project Path="cc/cc.vcxproj" Id="5242f086-f213-43e3-a887-4cc085a12f91">
+    <BuildDependency Project="cc-lib/cc-lib.vcxproj" />
+  </Project>
+</Solution>

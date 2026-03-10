@@ -1,0 +1,19 @@
+#lib VisualEffectsV0
+
+#mac C 262
+#mac D 294
+#mac E 330
+#mac F 349
+#mac G 392
+#mac A 440
+
+ve sqrw frq *E len 150
+ve sqrw frq 0 len 150
+ve sqrw frq *E len 150
+ve sqrw frq 0 len 150
+ve sqrw frq *E len 150
+ve sqrw frq 0 len 150
+
+ve sqrw frq *C len 150
+ve sqrw frq *E len 150
+ve sqrw frq *G len 400
